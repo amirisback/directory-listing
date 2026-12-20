@@ -1,16 +1,25 @@
 import type { MetadataRoute } from "next";
+import { INITIAL_LISTINGS } from "@/lib/listing-data";
 import { seoConfig } from "@/lib/seo";
 
-// Add all your static routes here
-const staticRoutes = [
-  "", // Homepage
-];
+const staticRoutes = ["", "/listing", "/pasang-listing", "/tersimpan"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return staticRoutes.map((route) => ({
+  const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${seoConfig.siteUrl}${route}`,
     lastModified: new Date(),
-    changeFrequency: route === "" ? "daily" : "weekly",
-    priority: route === "" ? 1 : 0.8,
+    changeFrequency: route === "" || route === "/listing" ? "daily" : "weekly",
+    priority: route === "" ? 1 : route === "/listing" ? 0.9 : 0.7,
   }));
+
+  const listingEntries: MetadataRoute.Sitemap = INITIAL_LISTINGS.map(
+    (item) => ({
+      url: `${seoConfig.siteUrl}/listing/${item.slug}`,
+      lastModified: new Date(item.createdAt),
+      changeFrequency: "weekly",
+      priority: item.isFeatured ? 0.85 : 0.75,
+    })
+  );
+
+  return [...staticEntries, ...listingEntries];
 }

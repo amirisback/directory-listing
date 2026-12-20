@@ -1,0 +1,32 @@
+[
+  {
+    "id": "putra",
+    "name": "Kos Putra",
+    "shortName": "Putra",
+    "description": "Khusus penghuni pria, nyaman dan fokus belajar maupun bekerja."
+  },
+  {
+    "id": "putri",
+    "name": "Kos Putri",
+    "shortName": "Putri",
+    "description": "Keamanan ekstra dengan CCTV, gerbang terkunci, dan lingkungan kondusif."
+  },
+  {
+    "id": "campur",
+    "name": "Kos Campur",
+    "shortName": "Campur",
+    "description": "Fleksibel untuk pekerja dan mahasiswa dengan tata tertib bersama."
+  },
+  {
+    "id": "eksklusif",
+    "name": "Kos Eksklusif",
+    "shortName": "Eksklusif",
+    "description": "Kamar full furnished, AC, water heater, dan layanan kebersihan berkala."
+  },
+  {
+    "id": "apartemen",
+    "name": "Apartemen Studio",
+    "shortName": "Apartemen",
+    "description": "Unit studio mandiri dengan pantry pribadi, balkon, dan akses kartu."
+  }
+]

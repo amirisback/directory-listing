@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="sky7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="292" fill="url(#sky7)"/>
+  <!-- Rooftop Pergola -->
+  <rect x="44" y="54" width="712" height="20" rx="4" fill="#7c4a21"/>
+  <g fill="#92400e">
+    <rect x="86" y="74" width="14" height="292"/>
+    <rect x="700" y="74" width="14" height="292"/>
+    <rect x="172" y="34" width="16" height="22"/>
+    <rect x="272" y="34" width="16" height="22"/>
+    <rect x="372" y="34" width="16" height="22"/>
+    <rect x="472" y="34" width="16" height="22"/>
+    <rect x="572" y="34" width="16" height="22"/>
+  </g>
+  <!-- String Lights -->
+  <path d="M100 94Q250 156 400 94Q550 156 700 94" stroke="#334155" stroke-width="2.5" fill="none"/>
+  <g fill="#fbbf24">
+    <circle cx="170" cy="118" r="8"/>
+    <circle cx="250" cy="126" r="8"/>
+    <circle cx="330" cy="116" r="8"/>
+    <circle cx="470" cy="116" r="8"/>
+    <circle cx="550" cy="126" r="8"/>
+    <circle cx="630" cy="118" r="8"/>
+  </g>
+
+  <!-- Decking Floor -->
+  <rect x="0" y="366" width="800" height="154" fill="#d6bfa2"/>
+  <path d="M0 404h800M0 444h800M0 484h800" stroke="#b08968" stroke-width="2" stroke-opacity="0.45"/>
+
+  <!-- Pantry / Communal Bar -->
+  <rect x="116" y="294" width="568" height="16" rx="4" fill="#0f766e"/>
+  <rect x="128" y="310" width="544" height="86" rx="6" fill="#134e4a"/>
+  <line x1="264" y1="310" x2="264" y2="396" stroke="#0f766e" stroke-width="3"/>
+  <line x1="400" y1="310" x2="400" y2="396" stroke="#0f766e" stroke-width="3"/>
+  <line x1="536" y1="310" x2="536" y2="396" stroke="#0f766e" stroke-width="3"/>
+
+  <!-- Bar Stools -->
+  <g>
+    <rect x="176" y="352" width="60" height="14" rx="6" fill="#f59e0b"/>
+    <line x1="188" y1="366" x2="184" y2="438" stroke="#0f172a" stroke-width="5"/>
+    <line x1="224" y1="366" x2="228" y2="438" stroke="#0f172a" stroke-width="5"/>
+  </g>
+  <g>
+    <rect x="370" y="352" width="60" height="14" rx="6" fill="#f59e0b"/>
+    <line x1="382" y1="366" x2="378" y2="438" stroke="#0f172a" stroke-width="5"/>
+    <line x1="418" y1="366" x2="422" y2="438" stroke="#0f172a" stroke-width="5"/>
+  </g>
+  <g>
+    <rect x="564" y="352" width="60" height="14" rx="6" fill="#f59e0b"/>
+    <line x1="576" y1="366" x2="572" y2="438" stroke="#0f172a" stroke-width="5"/>
+    <line x1="612" y1="366" x2="616" y2="438" stroke="#0f172a" stroke-width="5"/>
+  </g>
+
+  <!-- Planters -->
+  <rect x="40" y="318" width="54" height="62" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="67" cy="292" r="30" fill="#0f766e"/>
+  <rect x="706" y="318" width="54" height="62" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="733" cy="292" r="30" fill="#14b8a6"/>
+</svg>

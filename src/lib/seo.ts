@@ -8,7 +8,7 @@ import { i18n } from "@/i18n/config";
 // Base URL for the site — update in .env for production (trailing slashes stripped)
 const rawSiteUrl = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
 const SITE_URL = rawSiteUrl.replace(/\/+$/, "");
-const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Amir App";
+const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "KosLokal.id";
 
 export const seoConfig = {
   siteUrl: SITE_URL,
@@ -103,7 +103,7 @@ export function generateWebsiteJsonLd(locale: Locale): Record<string, unknown> {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: `${seoConfig.siteUrl}/search?q={search_term_string}`,
+        urlTemplate: `${seoConfig.siteUrl}/listing?q={search_term_string}`,
       },
       "query-input": "required name=search_term_string",
     },
@@ -120,6 +120,63 @@ export function generateOrganizationJsonLd(): Record<string, unknown> {
     name: seoConfig.siteName,
     url: seoConfig.siteUrl,
     logo: `${seoConfig.siteUrl}/icon-512x512.svg`,
+  };
+}
+
+/**
+ * Generate JSON-LD structured data for a Kos / Lodging listing
+ */
+export function generateListingJsonLd({
+  name,
+  description,
+  slug,
+  streetAddress,
+  addressLocality,
+  addressRegion,
+  pricePerMonth,
+  rating,
+  reviewCount,
+  image,
+  telephone,
+}: {
+  name: string;
+  description: string;
+  slug: string;
+  streetAddress: string;
+  addressLocality: string;
+  addressRegion: string;
+  pricePerMonth: number;
+  rating: number;
+  reviewCount: number;
+  image: string;
+  telephone: string;
+}): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    name,
+    description,
+    url: `${seoConfig.siteUrl}/listing/${slug}`,
+    image: image.startsWith("http") ? image : `${seoConfig.siteUrl}${image}`,
+    telephone,
+    priceRange: `Rp ${pricePerMonth.toLocaleString("id-ID")}/bulan`,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress,
+      addressLocality,
+      addressRegion,
+      addressCountry: "ID",
+    },
+    aggregateRating:
+      reviewCount > 0
+        ? {
+            "@type": "AggregateRating",
+            ratingValue: rating,
+            reviewCount,
+            bestRating: 5,
+            worstRating: 1,
+          }
+        : undefined,
   };
 }
 

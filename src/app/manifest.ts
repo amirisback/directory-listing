@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "KosLokal.id",
+    short_name: "KosLokal",
+    description:
+      "Portal direktori info kos & hunian sewa mahasiswa/pekerja di Yogyakarta dan Bandung.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#f8fafc",
+    theme_color: "#0f766e",
     icons: [
       {
         src: "/icon-192x192.png",

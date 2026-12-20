@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="wall1" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f1f5f9"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="sun1" x1="500" y1="60" x2="220" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fef3c7" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#fef3c7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#99f6e4"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="floor1" x1="0" y1="360" x2="0" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d6bfa2"/>
+      <stop offset="1" stop-color="#bfa17d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#wall1)"/>
+  <rect x="0" y="362" width="800" height="158" fill="url(#floor1)"/>
+  <path d="M0 362h800" stroke="#a68966" stroke-width="2"/>
+  <path d="M0 410h800M0 462h800M160 362l-80 158M360 362l-50 158M560 362l30 158M720 362l80 158" stroke="#a68966" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Left Accent Panel -->
+  <rect x="0" y="0" width="210" height="362" fill="#0f766e"/>
+  <rect x="0" y="0" width="210" height="362" fill="#042f2e" fill-opacity="0.08"/>
+  <path d="M40 0v362M80 0v362M120 0v362M160 0v362" stroke="#14b8a6" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Large Architectural Window -->
+  <rect x="470" y="54" width="276" height="236" rx="6" fill="#0f172a"/>
+  <rect x="480" y="64" width="124" height="216" rx="3" fill="url(#sky1)"/>
+  <rect x="612" y="64" width="124" height="216" rx="3" fill="url(#sky1)"/>
+  <!-- Greenery outside window -->
+  <circle cx="520" cy="240" r="46" fill="#14b8a6" fill-opacity="0.55"/>
+  <circle cx="566" cy="252" r="36" fill="#0f766e" fill-opacity="0.45"/>
+  <circle cx="678" cy="236" r="52" fill="#0d9488" fill-opacity="0.45"/>
+  <rect x="480" y="254" width="256" height="26" fill="#0f766e" fill-opacity="0.28"/>
+  <!-- Window mullions -->
+  <line x1="608" y1="64" x2="608" y2="280" stroke="#0f172a" stroke-width="8"/>
+  <line x1="480" y1="192" x2="736" y2="192" stroke="#0f172a" stroke-width="4"/>
+  <!-- Light Ray -->
+  <polygon points="480,280 736,280 560,468 180,468" fill="url(#sun1)"/>
+
+  <!-- Air Conditioner -->
+  <rect x="255" y="42" width="166" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="274" y1="74" x2="402" y2="74" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="404" cy="58" r="3" fill="#0f766e"/>
+
+  <!-- Wall Art Frame -->
+  <rect x="280" y="132" width="120" height="96" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+  <rect x="294" y="146" width="92" height="68" fill="#f8fafc"/>
+  <circle cx="352" cy="176" r="18" fill="#f59e0b" fill-opacity="0.85"/>
+  <path d="M294 214l34-38 22 24 16-14 20 28H294z" fill="#0f766e"/>
+
+  <!-- Bed Platform & Headboard -->
+  <rect x="118" y="256" width="320" height="92" rx="8" fill="#7c4a21"/>
+  <rect x="110" y="328" width="336" height="64" rx="6" fill="#5c3518"/>
+  <rect x="128" y="388" width="18" height="22" rx="2" fill="#3e2410"/>
+  <rect x="410" y="388" width="18" height="22" rx="2" fill="#3e2410"/>
+  <!-- Mattress & Bedding -->
+  <rect x="126" y="294" width="304" height="58" rx="10" fill="#ffffff"/>
+  <rect x="126" y="316" width="304" height="44" rx="8" fill="#0f766e"/>
+  <path d="M126 322c46-12 96 8 152-4 54-10 102 6 152-2v44H126v-38z" fill="#115e59"/>
+  <!-- Pillows -->
+  <rect x="148" y="272" width="112" height="36" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="278" y="272" width="112" height="36" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <!-- Study Desk & Chair -->
+  <rect x="524" y="312" width="214" height="16" rx="4" fill="#8b5a2b"/>
+  <rect x="538" y="328" width="12" height="98" fill="#1e293b"/>
+  <rect x="712" y="328" width="12" height="98" fill="#1e293b"/>
+  <!-- Laptop & Lamp -->
+  <path d="M566 312l12-34h56l-10 34H566z" fill="#334155"/>
+  <rect x="556" y="310" width="76" height="4" rx="2" fill="#0f172a"/>
+  <rect x="688" y="254" width="6" height="58" fill="#1e293b"/>
+  <path d="M674 256c0-14 34-14 34 0h-34z" fill="#f59e0b"/>
+  <!-- Chair -->
+  <rect x="588" y="346" width="54" height="12" rx="4" fill="#0f766e"/>
+  <path d="M594 358l-8 56M636 358l8 56" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Nightstand & Plant -->
+  <rect x="38" y="316" width="64" height="72" rx="6" fill="#7c4a21"/>
+  <rect x="46" y="328" width="48" height="22" rx="3" fill="#9a6332"/>
+  <circle cx="70" cy="339" r="3" fill="#fef3c7"/>
+  <!-- Potted Monstera -->
+  <rect x="460" y="338" width="40" height="48" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <ellipse cx="468" cy="322" rx="18" ry="26" transform="rotate(-24 468 322)" fill="#0f766e"/>
+  <ellipse cx="492" cy="316" rx="18" ry="26" transform="rotate(20 492 316)" fill="#14b8a6"/>
+  <ellipse cx="480" cy="306" rx="12" ry="20" fill="#0d9488"/>
+
+  <!-- Woven Rug -->
+  <ellipse cx="320" cy="442" rx="190" ry="30" fill="#f8fafc" fill-opacity="0.72" stroke="#cbd5e1" stroke-width="2"/>
+</svg>

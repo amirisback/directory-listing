@@ -1,0 +1,1110 @@
+[
+  {
+    "id": "kos-01",
+    "slug": "griya-cendana-pogung-eksklusif",
+    "title": "Griya Cendana Pogung Eksklusif",
+    "category": "eksklusif",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "pogung",
+    "areaName": "Pogung",
+    "address": "Jl. Pogung Lor No. 24, Sinduadi, Mlati, Sleman",
+    "nearbyLandmarks": [
+      "500 m ke Fakultas Teknik UGM",
+      "850 m ke RSUP Dr. Sardjito",
+      "300 m ke kawasan kuliner Pogung Raya"
+    ],
+    "pricePerMonth": 1950000,
+    "pricePerYear": 21500000,
+    "deposit": 500000,
+    "electricityIncluded": false,
+    "roomSize": "4 × 4.5 m",
+    "roomsAvailable": 2,
+    "rating": 4.9,
+    "reviewCount": 34,
+    "isFeatured": true,
+    "isBoostTop": true,
+    "isVerified": true,
+    "packageId": "boost-top",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "laundry",
+      "akses-24-jam",
+      "water-heater"
+    ],
+    "images": [
+      "/images/kos-eksklusif-1.svg",
+      "/images/fasilitas-komunal.svg",
+      "/images/eksterior-kos.svg"
+    ],
+    "description": "Hunian eksklusif baru di jantung Pogung dengan desain minimalis tropis, pencahayaan alami maksimal, serta meja kerja ergonomis. Cocok untuk mahasiswa kedokteran, teknik, atau pekerja remote yang mencari ketenangan dekat UGM.",
+    "rules": [
+      "Akses gerbang kartu 24 jam dengan CCTV area umum",
+      "Tamu lawan jenis hanya di ruang tamu lobby hingga pukul 22.00",
+      "Dilarang merokok di dalam kamar",
+      "Kebersihan kamar rutin dua minggu sekali termasuk harga sewa"
+    ],
+    "owner": {
+      "name": "Budi Hartono",
+      "phone": "+62 812-3456-7801",
+      "whatsapp": "6281234567801",
+      "responseRate": "98% · < 15 mnt",
+      "joinedYear": 2022
+    },
+    "reviews": [
+      {
+        "id": "rev-01a",
+        "author": "Nadia Kusuma",
+        "role": "Mahasiswi Magister UGM",
+        "rating": 5,
+        "date": "2026-10-12",
+        "comment": "WiFi stabil banget untuk kuliah daring dan upload riset. Air panas lancar, suasana malam tenang."
+      },
+      {
+        "id": "rev-01b",
+        "author": "Raka Prasetyo",
+        "role": "Software Engineer",
+        "rating": 5,
+        "date": "2026-09-28",
+        "comment": "Parkir mobil lega dan penjaga sangat responsif. Jalan kaki ke Sardjito dan kafe sekitar hanya lima menit."
+      }
+    ],
+    "createdAt": "2026-11-28"
+  },
+  {
+    "id": "kos-02",
+    "slug": "dago-atelier-residence-bandung",
+    "title": "Dago Atelier Residence Bandung",
+    "category": "eksklusif",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "dago",
+    "areaName": "Dago",
+    "address": "Jl. Ir. H. Juanda Gg. Siliwangi No. 18, Coblong, Bandung",
+    "nearbyLandmarks": [
+      "700 m ke Gerbang Depan ITB",
+      "1.2 km ke Unpad Dipatiukur",
+      "400 m ke Simpang Dago"
+    ],
+    "pricePerMonth": 2350000,
+    "pricePerYear": 26000000,
+    "deposit": 750000,
+    "electricityIncluded": true,
+    "roomSize": "4 × 5 m",
+    "roomsAvailable": 1,
+    "rating": 4.9,
+    "reviewCount": 41,
+    "isFeatured": true,
+    "isBoostTop": true,
+    "isVerified": true,
+    "packageId": "boost-top",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "akses-24-jam",
+      "water-heater"
+    ],
+    "images": [
+      "/images/kos-eksklusif-2.svg",
+      "/images/fasilitas-komunal.svg",
+      "/images/eksterior-kos.svg"
+    ],
+    "description": "Coliving butik bernuansa kayu dan beton ekspos di udara sejuk Dago Atas. Tersedia lounge bersama untuk kerja kolaboratif, pantry lengkap dengan microwave, dan jendela besar menghadap pepohonan.",
+    "rules": [
+      "Khusus penghuni non-perokok di area indoor",
+      "Jam tenang diberlakukan mulai pukul 22.30",
+      "Tamu menginap wajib melapor pengelola",
+      "Listrik pemakaian wajar termasuk hingga 150 kWh/bulan"
+    ],
+    "owner": {
+      "name": "Ratna Wulandari",
+      "phone": "+62 813-2201-4402",
+      "whatsapp": "6281322014402",
+      "responseRate": "99% · < 10 mnt",
+      "joinedYear": 2021
+    },
+    "reviews": [
+      {
+        "id": "rev-02a",
+        "author": "Dimas Ardiansyah",
+        "role": "Mahasiswa Desain ITB",
+        "rating": 5,
+        "date": "2026-11-04",
+        "comment": "Rooftop lounge enak banget buat ngerjain tugas bareng. Desain kamar persis seperti foto."
+      },
+      {
+        "id": "rev-02b",
+        "author": "Sari Melati",
+        "role": "Product Designer",
+        "rating": 5,
+        "date": "2026-10-19",
+        "comment": "Lokasi strategis dekat ITB dan banyak tempat makan. Water heater sangat membantu saat pagi dingin di Bandung."
+      }
+    ],
+    "createdAt": "2026-11-26"
+  },
+  {
+    "id": "kos-03",
+    "slug": "pondok-melati-seturan-putri",
+    "title": "Pondok Melati Seturan Putri",
+    "category": "putri",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "seturan",
+    "areaName": "Seturan",
+    "address": "Jl. Seturan Raya No. 78B, Caturtunggal, Depok, Sleman",
+    "nearbyLandmarks": [
+      "600 m ke UPN Veteran Yogyakarta",
+      "450 m ke STIE YKPN",
+      "200 m ke Superindo Seturan"
+    ],
+    "pricePerMonth": 1450000,
+    "pricePerYear": 16200000,
+    "deposit": 300000,
+    "electricityIncluded": false,
+    "roomSize": "3.5 × 4 m",
+    "roomsAvailable": 3,
+    "rating": 4.8,
+    "reviewCount": 27,
+    "isFeatured": true,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "featured-30",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "dapur",
+      "laundry",
+      "water-heater"
+    ],
+    "images": [
+      "/images/kos-putri-1.svg",
+      "/images/eksterior-kos.svg",
+      "/images/fasilitas-komunal.svg"
+    ],
+    "description": "Kos putri yang bersih, terang, dan terjaga keamanannya di tengah kawasan Seturan. Ibu kos tinggal di lokasi, tersedia ruang jemur beratap, serta dapur bersama dengan kompor induksi dan kulkas dua pintu.",
+    "rules": [
+      "Khusus mahasiswi dan karyawati",
+      "Gerbang utama dikunci pukul 23.00 (penghuni pegang kunci pribadi)",
+      "Tamu pria hanya diterima di teras depan",
+      "Tidak diperkenankan membawa hewan peliharaan"
+    ],
+    "owner": {
+      "name": "Ibu Sri Mulyani",
+      "phone": "+62 818-4455-7803",
+      "whatsapp": "6281844557803",
+      "responseRate": "96% · < 20 mnt",
+      "joinedYear": 2023
+    },
+    "reviews": [
+      {
+        "id": "rev-03a",
+        "author": "Aulia Rahma",
+        "role": "Mahasiswi YKPN",
+        "rating": 5,
+        "date": "2026-10-30",
+        "comment": "Ibu kos ramah banget, lingkungan aman dan dekat minimarket maupun laundry kiloan."
+      }
+    ],
+    "createdAt": "2026-11-24"
+  },
+  {
+    "id": "kos-04",
+    "slug": "studio-veranda-sukajadi-apartemen",
+    "title": "Studio Veranda Sukajadi",
+    "category": "apartemen",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "sukajadi",
+    "areaName": "Sukajadi",
+    "address": "Jl. Sukajadi No. 142, Pasteur, Bandung",
+    "nearbyLandmarks": [
+      "500 m ke Paris Van Java Mall",
+      "1.4 km ke RS Hasan Sadikin",
+      "2.1 km ke Universitas Maranatha"
+    ],
+    "pricePerMonth": 3600000,
+    "pricePerYear": 39500000,
+    "deposit": 1500000,
+    "electricityIncluded": false,
+    "roomSize": "26 m²",
+    "roomsAvailable": 2,
+    "rating": 4.8,
+    "reviewCount": 19,
+    "isFeatured": true,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "featured-30",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "akses-24-jam",
+      "water-heater"
+    ],
+    "images": [
+      "/images/apartemen-1.svg",
+      "/images/kos-eksklusif-2.svg",
+      "/images/fasilitas-komunal.svg"
+    ],
+    "description": "Unit apartemen studio full furnished dengan kitchen set pribadi, smart TV, balkon menghadap timur, serta akses kolam renang dan gym gedung. Ideal untuk pekerja profesional atau ekspatriat di Bandung Utara.",
+    "rules": [
+      "Minimal masa sewa 3 bulan",
+      "IPL gedung sudah termasuk dalam biaya bulanan",
+      "Dilarang mengadakan pesta di dalam unit",
+      "Wajib menyerahkan fotokopi KTP saat check-in"
+    ],
+    "owner": {
+      "name": "Hendra Wijaya",
+      "phone": "+62 811-2300-8804",
+      "whatsapp": "6281123008804",
+      "responseRate": "97% · < 15 mnt",
+      "joinedYear": 2022
+    },
+    "reviews": [
+      {
+        "id": "rev-04a",
+        "author": "Kevin Tan",
+        "role": "Konsultan Keuangan",
+        "rating": 5,
+        "date": "2026-11-01",
+        "comment": "Unit rapi, balkon sejuk pagi hari, tinggal jalan kaki ke PVJ untuk belanja harian."
+      }
+    ],
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "kos-05",
+    "slug": "wisma-taman-gejayan-campur",
+    "title": "Wisma Taman Gejayan Coliving",
+    "category": "campur",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "gejayan",
+    "areaName": "Gejayan",
+    "address": "Jl. Affandi Gg. Mawar No. 9, Gejayan, Depok, Sleman",
+    "nearbyLandmarks": [
+      "650 m ke Kampus UNY",
+      "800 m ke Universitas Sanata Dharma",
+      "350 m ke halte Trans Jogja"
+    ],
+    "pricePerMonth": 1550000,
+    "pricePerYear": 17000000,
+    "deposit": 400000,
+    "electricityIncluded": false,
+    "roomSize": "3.5 × 4.5 m",
+    "roomsAvailable": 4,
+    "rating": 4.7,
+    "reviewCount": 22,
+    "isFeatured": true,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "featured-30",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "akses-24-jam"
+    ],
+    "images": [
+      "/images/kos-campur-1.svg",
+      "/images/fasilitas-komunal.svg",
+      "/images/eksterior-kos.svg"
+    ],
+    "description": "Coliving modern berkonsep komunitas kecil di gang tenang Gejayan. Lantai dipisah untuk penghuni pria dan wanita demi kenyamanan bersama, dilengkapi halaman hijau dan meja makan bersama.",
+    "rules": [
+      "Lantai 1 khusus pria, lantai 2 khusus wanita",
+      "Akses gerbang 24 jam menggunakan fingerprint",
+      "Parkir mobil tersedia untuk 4 unit (konfirmasi ketersediaan)",
+      "Dilarang membuat keributan di atas pukul 22.00"
+    ],
+    "owner": {
+      "name": "Bagus Santoso",
+      "phone": "+62 821-3800-7805",
+      "whatsapp": "6282138007805",
+      "responseRate": "95% · < 30 mnt",
+      "joinedYear": 2023
+    },
+    "reviews": [
+      {
+        "id": "rev-05a",
+        "author": "Tari Andini",
+        "role": "Desainer Grafis",
+        "rating": 5,
+        "date": "2026-10-08",
+        "comment": "Lingkungan tenang walau dekat jalan besar Gejayan. Internet kencang dan tetangga kos sangat suportif."
+      }
+    ],
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "kos-06",
+    "slug": "dipatiukur-hub-putra-bandung",
+    "title": "Dipatiukur Hub Putra",
+    "category": "putra",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "dipatiukur",
+    "areaName": "Dipatiukur",
+    "address": "Jl. Dipatiukur No. 64B, Lebakgede, Coblong, Bandung",
+    "nearbyLandmarks": [
+      "250 m ke Kampus Unpad Dipatiukur",
+      "450 m ke Unikom",
+      "900 m ke ITB Ganesha"
+    ],
+    "pricePerMonth": 1150000,
+    "pricePerYear": 12600000,
+    "deposit": 250000,
+    "electricityIncluded": true,
+    "roomSize": "3 × 3.5 m",
+    "roomsAvailable": 5,
+    "rating": 4.6,
+    "reviewCount": 18,
+    "isFeatured": true,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "featured-30",
+    "facilities": [
+      "wifi",
+      "kamar-mandi-dalam",
+      "dapur",
+      "akses-24-jam",
+      "laundry"
+    ],
+    "images": ["/images/kos-putra-1.svg", "/images/eksterior-kos.svg"],
+    "description": "Kos putra rapi dan strategis tepat di koridor kampus Dipatiukur. Biaya sudah termasuk listrik standar, WiFi fiber 100 Mbps, dan air bersih. Cocok untuk mahasiswa yang ingin jalan kaki ke kampus.",
+    "rules": [
+      "Khusus mahasiswa dan pekerja pria",
+      "Tidak membawa tamu perempuan ke dalam kamar",
+      "Wajib menjaga kebersihan area dapur dan parkir motor",
+      "Bayar sewa paling lambat tanggal 5 setiap bulan"
+    ],
+    "owner": {
+      "name": "Asep Kurniawan",
+      "phone": "+62 852-9100-7806",
+      "whatsapp": "6285291007806",
+      "responseRate": "94% · < 25 mnt",
+      "joinedYear": 2021
+    },
+    "reviews": [
+      {
+        "id": "rev-06a",
+        "author": "Fajar Nugroho",
+        "role": "Mahasiswa Hukum Unpad",
+        "rating": 5,
+        "date": "2026-09-14",
+        "comment": "Hemat banget karena listrik dan air sudah termasuk. Jalan kaki 3 menit sudah sampai kelas."
+      }
+    ],
+    "createdAt": "2026-11-18"
+  },
+  {
+    "id": "kos-07",
+    "slug": "kos-putra-merapi-pogung",
+    "title": "Kos Putra Merapi Pogung Baru",
+    "category": "putra",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "pogung",
+    "areaName": "Pogung",
+    "address": "Jl. Pogung Baru Blok C-12, Sinduadi, Sleman",
+    "nearbyLandmarks": [
+      "650 m ke Fakultas MIPA UGM",
+      "400 m ke Apotek & Warung Makan Burjo",
+      "1.1 km ke Monjali"
+    ],
+    "pricePerMonth": 750000,
+    "pricePerYear": 8400000,
+    "deposit": 200000,
+    "electricityIncluded": false,
+    "roomSize": "3 × 3 m",
+    "roomsAvailable": 3,
+    "rating": 4.4,
+    "reviewCount": 14,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": ["wifi", "dapur", "akses-24-jam"],
+    "images": ["/images/kos-putra-1.svg", "/images/eksterior-kos.svg"],
+    "description": "Pilihan ekonomis bagi mahasiswa UGM di area Pogung Baru. Tersedia kasur busa, lemari kayu, meja belajar, kamar mandi luar bersih yang rutin disikat tiga kali seminggu, dan parkiran motor beratap.",
+    "rules": [
+      "Khusus putra",
+      "Tamu menginap wajib izin penjaga kos",
+      "Listrik token ditanggung penghuni kamar"
+    ],
+    "owner": {
+      "name": "Pak Suryadi",
+      "phone": "+62 817-2201-7807",
+      "whatsapp": "6281722017807",
+      "responseRate": "91% · < 45 mnt",
+      "joinedYear": 2020
+    },
+    "reviews": [
+      {
+        "id": "rev-07a",
+        "author": "Ilham Saputra",
+        "role": "Mahasiswa Teknik UGM",
+        "rating": 4,
+        "date": "2026-08-22",
+        "comment": "Harga ramah kantong mahasiswa, air sumur jernih dan tidak pernah mati."
+      }
+    ],
+    "createdAt": "2026-11-16"
+  },
+  {
+    "id": "kos-08",
+    "slug": "kotabaru-heritage-studio",
+    "title": "Kotabaru Heritage Studio",
+    "category": "eksklusif",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "kotabaru",
+    "areaName": "Kotabaru",
+    "address": "Jl. Suroto No. 11, Kotabaru, Gondokusuman, Yogyakarta",
+    "nearbyLandmarks": [
+      "600 m ke Stadion Kridosono",
+      "1.1 km ke Stasiun Lempuyangan",
+      "1.5 km ke Malioboro"
+    ],
+    "pricePerMonth": 2100000,
+    "pricePerYear": 23500000,
+    "deposit": 500000,
+    "electricityIncluded": false,
+    "roomSize": "4 × 4 m",
+    "roomsAvailable": 1,
+    "rating": 4.9,
+    "reviewCount": 16,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "water-heater",
+      "akses-24-jam"
+    ],
+    "images": ["/images/kos-eksklusif-1.svg", "/images/fasilitas-komunal.svg"],
+    "description": "Bangunan tenang dengan sentuhan arsitektur klasik Kotabaru dan interior modern. Dikelilingi pohon rindang, cocok untuk pekerja kreatif, dokter residen, atau mahasiswa S2.",
+    "rules": [
+      "Dilarang merokok di dalam ruangan",
+      "Menjaga ketenangan lingkungan cagar budaya",
+      "Tamu menginap dikenakan biaya tambahan setelah 2 malam"
+    ],
+    "owner": {
+      "name": "Arif Rahman",
+      "phone": "+62 812-9001-7808",
+      "whatsapp": "6281290017808",
+      "responseRate": "97% · < 20 mnt",
+      "joinedYear": 2022
+    },
+    "reviews": [
+      {
+        "id": "rev-08a",
+        "author": "Dita Lestari",
+        "role": "Dokter Residen",
+        "rating": 5,
+        "date": "2026-10-15",
+        "comment": "Kawasan paling nyaman di pusat Jogja. Pagi hari sejuk untuk lari di sekitar Kotabaru."
+      }
+    ],
+    "createdAt": "2026-11-15"
+  },
+  {
+    "id": "kos-09",
+    "slug": "babarsari-smart-kost-putra",
+    "title": "Babarsari Smart Kost",
+    "category": "putra",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "babarsari",
+    "areaName": "Babarsari",
+    "address": "Jl. Babarsari TB 16 No. 32, Caturtunggal, Depok, Sleman",
+    "nearbyLandmarks": [
+      "300 m ke Kampus Atma Jaya Babarsari",
+      "750 m ke UPN Veteran",
+      "1.2 km ke Transmart Maguwoharjo"
+    ],
+    "pricePerMonth": 950000,
+    "pricePerYear": 10500000,
+    "deposit": 250000,
+    "electricityIncluded": false,
+    "roomSize": "3 × 3.5 m",
+    "roomsAvailable": 4,
+    "rating": 4.5,
+    "reviewCount": 12,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": false,
+    "packageId": "gratis",
+    "facilities": ["wifi", "kamar-mandi-dalam", "akses-24-jam", "laundry"],
+    "images": ["/images/kos-putra-1.svg", "/images/eksterior-kos.svg"],
+    "description": "Kos praktis selangkah dari kampus Atma Jaya dan kawasan kuliner Babarsari. Setiap kamar dilengkapi jendela menghadap luar, lemari sliding, kasur springbed, dan kamar mandi dalam.",
+    "rules": [
+      "Khusus penghuni putra",
+      "Akses pagar 24 jam",
+      "Parkir motor dalam gedung dengan CCTV"
+    ],
+    "owner": {
+      "name": "Yohanes Adi",
+      "phone": "+62 856-4300-7809",
+      "whatsapp": "6285643007809",
+      "responseRate": "88% · < 1 jam",
+      "joinedYear": 2024
+    },
+    "reviews": [
+      {
+        "id": "rev-09a",
+        "author": "Bima Pratama",
+        "role": "Mahasiswa Informatika",
+        "rating": 4,
+        "date": "2026-09-03",
+        "comment": "Dekat banget sama kampus, tinggal jalan kaki. Laundry di lantai bawah memudahkan."
+      }
+    ],
+    "createdAt": "2026-11-12"
+  },
+  {
+    "id": "kos-10",
+    "slug": "mataram-loft-apartemen-seturan",
+    "title": "Mataram Loft Studio Seturan",
+    "category": "apartemen",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "seturan",
+    "areaName": "Seturan",
+    "address": "Jl. Perumnas Seturan No. 5, Depok, Sleman",
+    "nearbyLandmarks": [
+      "900 m ke Plaza Ambarrukmo",
+      "700 m ke UPN Veteran Yogyakarta",
+      "450 m ke Hartono Mall corridor"
+    ],
+    "pricePerMonth": 3100000,
+    "pricePerYear": 34000000,
+    "deposit": 1000000,
+    "electricityIncluded": false,
+    "roomSize": "24 m²",
+    "roomsAvailable": 2,
+    "rating": 4.7,
+    "reviewCount": 21,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "akses-24-jam",
+      "water-heater"
+    ],
+    "images": ["/images/apartemen-1.svg", "/images/kos-eksklusif-2.svg"],
+    "description": "Studio loft modern di koridor Seturan-Babarsari dengan akses elevator, keamanan 24 jam, dan kitchen set pribadi. Sangat ideal untuk profesional yang sering berpindah kota atau pekerja remote.",
+    "rules": [
+      "Kapasitas maksimal 2 penghuni",
+      "Wajib deposit jaminan saat serah terima kunci",
+      "Bebas asap rokok di dalam unit"
+    ],
+    "owner": {
+      "name": "Maya Kusuma",
+      "phone": "+62 813-9801-7810",
+      "whatsapp": "6281398017810",
+      "responseRate": "95% · < 30 mnt",
+      "joinedYear": 2023
+    },
+    "reviews": [
+      {
+        "id": "rev-10a",
+        "author": "Rizky Fadhil",
+        "role": "Remote Product Manager",
+        "rating": 5,
+        "date": "2026-10-25",
+        "comment": "Internet fiber kencang, meja kerja luas menghadap kota, keamanan sangat baik."
+      }
+    ],
+    "createdAt": "2026-11-10"
+  },
+  {
+    "id": "kos-11",
+    "slug": "kinara-kost-putri-gejayan",
+    "title": "Kinara Kost Putri Gejayan",
+    "category": "putri",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "gejayan",
+    "areaName": "Gejayan",
+    "address": "Jl. Demangan Baru No. 41, Caturtunggal, Depok, Sleman",
+    "nearbyLandmarks": [
+      "500 m ke Kampus UNY",
+      "350 m ke Olifant & Kafe Demangan",
+      "1.1 km ke UGM Boulevard"
+    ],
+    "pricePerMonth": 1100000,
+    "pricePerYear": 12000000,
+    "deposit": 300000,
+    "electricityIncluded": false,
+    "roomSize": "3 × 4 m",
+    "roomsAvailable": 2,
+    "rating": 4.6,
+    "reviewCount": 15,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": ["wifi", "kamar-mandi-dalam", "dapur", "laundry"],
+    "images": ["/images/kos-putri-1.svg", "/images/fasilitas-komunal.svg"],
+    "description": "Kos putri hangat di kawasan Demangan Baru yang rindang dan mudah dijangkau dari UNY maupun UGM. Lingkungan bersih, banyak tempat makan sehat, dan ruang belajar bersama ber-AC.",
+    "rules": [
+      "Khusus putri",
+      "Jam malam gerbang pukul 22.30 (bisa konfirmasi jika lembur)",
+      "Dapur bersama dibersihkan bersama sesuai jadwal"
+    ],
+    "owner": {
+      "name": "Ibu Endah",
+      "phone": "+62 819-4002-7811",
+      "whatsapp": "6281940027811",
+      "responseRate": "93% · < 30 mnt",
+      "joinedYear": 2022
+    },
+    "reviews": [
+      {
+        "id": "rev-11a",
+        "author": "Citra Kirana",
+        "role": "Mahasiswi Pendidikan UNY",
+        "rating": 5,
+        "date": "2026-09-19",
+        "comment": "Kamar sejuk dan pencahayaan bagus. Dekat banget ke toko buku dan minimarket."
+      }
+    ],
+    "createdAt": "2026-11-08"
+  },
+  {
+    "id": "kos-12",
+    "slug": "surya-campur-babarsari",
+    "title": "Surya House Campur Babarsari",
+    "category": "campur",
+    "cityId": "yogyakarta",
+    "cityName": "Yogyakarta",
+    "areaId": "babarsari",
+    "areaName": "Babarsari",
+    "address": "Jl. Tambakbayan No. 17, Caturtunggal, Depok, Sleman",
+    "nearbyLandmarks": [
+      "600 m ke Kampus UP45",
+      "900 m ke Atma Jaya",
+      "1.4 km ke Bandara Adisutjipto lama"
+    ],
+    "pricePerMonth": 1250000,
+    "pricePerYear": 13800000,
+    "deposit": 300000,
+    "electricityIncluded": false,
+    "roomSize": "3.5 × 3.5 m",
+    "roomsAvailable": 6,
+    "rating": 4.3,
+    "reviewCount": 9,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": false,
+    "packageId": "gratis",
+    "facilities": ["wifi", "ac", "kamar-mandi-dalam", "akses-24-jam"],
+    "images": ["/images/kos-campur-1.svg", "/images/eksterior-kos.svg"],
+    "description": "Hunian campur ekonomis dengan kamar ber-AC dan kamar mandi dalam di area Tambakbayan Babarsari. Tersedia akses 24 jam untuk pekerja shift atau mahasiswa tingkat akhir.",
+    "rules": [
+      "Wajib menjaga ketertiban dan norma setempat",
+      "Dilarang membawa minuman keras",
+      "Parkir motor gratis di dalam halaman"
+    ],
+    "owner": {
+      "name": "Taufik Hidayat",
+      "phone": "+62 822-7700-7812",
+      "whatsapp": "6282277007812",
+      "responseRate": "85% · < 1 jam",
+      "joinedYear": 2024
+    },
+    "reviews": [
+      {
+        "id": "rev-12a",
+        "author": "Andri Wijaya",
+        "role": "Staff Hotel",
+        "rating": 4,
+        "date": "2026-10-02",
+        "comment": "Akses 24 jam sangat cocok buat yang kerja shift malam. Harga AC masih masuk akal."
+      }
+    ],
+    "createdAt": "2026-11-06"
+  },
+  {
+    "id": "kos-13",
+    "slug": "padasuka-putri-dago-bandung",
+    "title": "Dago Asri Kost Putri",
+    "category": "putri",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "dago",
+    "areaName": "Dago",
+    "address": "Jl. Tubagus Ismail Dalam No. 15, Coblong, Bandung",
+    "nearbyLandmarks": [
+      "850 m ke ITB Ganesha",
+      "650 m ke Unpad Dipatiukur",
+      "500 m ke Monumen Perjuangan"
+    ],
+    "pricePerMonth": 1650000,
+    "pricePerYear": 18200000,
+    "deposit": 500000,
+    "electricityIncluded": false,
+    "roomSize": "3.5 × 4 m",
+    "roomsAvailable": 2,
+    "rating": 4.8,
+    "reviewCount": 26,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": [
+      "wifi",
+      "kamar-mandi-dalam",
+      "dapur",
+      "laundry",
+      "water-heater",
+      "parkir-mobil"
+    ],
+    "images": ["/images/kos-putri-1.svg", "/images/fasilitas-komunal.svg"],
+    "description": "Kos putri sejuk di Tubagus Ismail dengan pemandangan pepohonan dan udara segar tanpa perlu AC sepanjang hari. Dilengkapi water heater pribadi, dapur bersama bersih, serta pengamanan CCTV 24 jam.",
+    "rules": [
+      "Khusus mahasiswi dan karyawati",
+      "Tamu pria hanya di ruang tamu depan",
+      "Dilarang membawa alat masak listrik daya besar ke kamar"
+    ],
+    "owner": {
+      "name": "Ibu Lilis Suryani",
+      "phone": "+62 812-2100-7813",
+      "whatsapp": "6281221007813",
+      "responseRate": "97% · < 20 mnt",
+      "joinedYear": 2021
+    },
+    "reviews": [
+      {
+        "id": "rev-13a",
+        "author": "Putri Maharani",
+        "role": "Mahasiswi Arsitektur ITB",
+        "rating": 5,
+        "date": "2026-10-21",
+        "comment": "Lingkungan sangat aman dan tenang. Water heater selalu panas dan dapur terawat setiap hari."
+      }
+    ],
+    "createdAt": "2026-11-05"
+  },
+  {
+    "id": "kos-14",
+    "slug": "buahbatu-prime-campur-bandung",
+    "title": "Buahbatu Prime Coliving",
+    "category": "campur",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "buahbatu",
+    "areaName": "Buahbatu",
+    "address": "Jl. Terusan Buahbatu No. 201, Kujangsari, Bandung",
+    "nearbyLandmarks": [
+      "1.4 km ke Telkom University",
+      "600 m ke Gerbang Tol Buahbatu",
+      "900 m ke Transmart Buahbatu"
+    ],
+    "pricePerMonth": 1350000,
+    "pricePerYear": 14900000,
+    "deposit": 350000,
+    "electricityIncluded": false,
+    "roomSize": "3.5 × 4 m",
+    "roomsAvailable": 4,
+    "rating": 4.6,
+    "reviewCount": 17,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "akses-24-jam"
+    ],
+    "images": ["/images/kos-campur-1.svg", "/images/eksterior-kos.svg"],
+    "description": "Hunian modern dekat gerbang tol Buahbatu dan kampus Telkom University. Parkir mobil luas, akses kartu 24 jam, dan ruangan bersama dengan dispenser air minum gratis.",
+    "rules": [
+      "Wajib menunjukkan identitas resmi saat check-in",
+      "Parkir mobil mengikuti slot penghuni terdaftar",
+      "Menjaga kebersihan area komunal"
+    ],
+    "owner": {
+      "name": "Dedi Firmansyah",
+      "phone": "+62 813-8802-7814",
+      "whatsapp": "6281388027814",
+      "responseRate": "93% · < 30 mnt",
+      "joinedYear": 2023
+    },
+    "reviews": [
+      {
+        "id": "rev-14a",
+        "author": "Gilang Ramadhan",
+        "role": "Mahasiswa Telkom University",
+        "rating": 5,
+        "date": "2026-09-29",
+        "comment": "Akses tol gampang banget dan parkiran mobil lega. Kamar dingin dan kedap suara."
+      }
+    ],
+    "createdAt": "2026-11-04"
+  },
+  {
+    "id": "kos-15",
+    "slug": "antapani-green-residence-bandung",
+    "title": "Antapani Green Residence",
+    "category": "campur",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "antapani",
+    "areaName": "Antapani",
+    "address": "Jl. Purwakarta No. 88, Antapani Tengah, Bandung",
+    "nearbyLandmarks": [
+      "1.8 km ke Stasiun Kiaracondong",
+      "700 m ke Pasar Tradisional Antapani",
+      "1.2 km ke Flyover Antapani"
+    ],
+    "pricePerMonth": 1200000,
+    "pricePerYear": 13000000,
+    "deposit": 300000,
+    "electricityIncluded": false,
+    "roomSize": "3.5 × 3.5 m",
+    "roomsAvailable": 3,
+    "rating": 4.5,
+    "reviewCount": 11,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": [
+      "wifi",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "laundry"
+    ],
+    "images": ["/images/eksterior-kos.svg", "/images/kos-campur-1.svg"],
+    "description": "Hunian asri di tengah perumahan tertata Antapani Tengah. Lingkungan aman dan bebas banjir, cocok bagi pekerja kantoran atau pasangan muda yang mencari ketenangan dari pusat macet Bandung.",
+    "rules": [
+      "Tamu menginap maksimal 2 malam per minggu",
+      "Menjaga kebersihan lorong dan tempat parkir",
+      "Tidak memelihara hewan berbulu"
+    ],
+    "owner": {
+      "name": "Wawan Setiawan",
+      "phone": "+62 857-2100-7815",
+      "whatsapp": "6285721007815",
+      "responseRate": "92% · < 40 mnt",
+      "joinedYear": 2022
+    },
+    "reviews": [
+      {
+        "id": "rev-15a",
+        "author": "Mega Puspita",
+        "role": "Analis Data",
+        "rating": 4,
+        "date": "2026-10-10",
+        "comment": "Kawasan tenang banget untuk istirahat sepulang kerja. Dekat minimarket dan jalur kuliner Purwakarta."
+      }
+    ],
+    "createdAt": "2026-11-02"
+  },
+  {
+    "id": "kos-16",
+    "slug": "dipatiukur-minimal-putri",
+    "title": "Paviliun Kenanga Dipatiukur",
+    "category": "putri",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "dipatiukur",
+    "areaName": "Dipatiukur",
+    "address": "Jl. Sekeloa Selatan No. 29, Coblong, Bandung",
+    "nearbyLandmarks": [
+      "500 m ke Unpad Dipatiukur",
+      "700 m ke Unikom",
+      "1.1 km ke Gasibu"
+    ],
+    "pricePerMonth": 900000,
+    "pricePerYear": 9800000,
+    "deposit": 200000,
+    "electricityIncluded": true,
+    "roomSize": "3 × 3 m",
+    "roomsAvailable": 2,
+    "rating": 4.4,
+    "reviewCount": 13,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": false,
+    "packageId": "gratis",
+    "facilities": ["wifi", "dapur", "laundry", "akses-24-jam"],
+    "images": ["/images/kos-putri-1.svg", "/images/eksterior-kos.svg"],
+    "description": "Kos putri ramah anggaran di Sekeloa dengan akses jalan kaki ke Unpad dan Unikom. Biaya sudah termasuk air bersih, listrik standar, dan WiFi bersama.",
+    "rules": [
+      "Khusus mahasiswi",
+      "Listrik pemakaian lampu & laptop sudah termasuk",
+      "Kunci gerbang dipegang masing-masing penghuni"
+    ],
+    "owner": {
+      "name": "Ibu Tini Kartini",
+      "phone": "+62 858-6200-7816",
+      "whatsapp": "6285862007816",
+      "responseRate": "89% · < 1 jam",
+      "joinedYear": 2023
+    },
+    "reviews": [
+      {
+        "id": "rev-16a",
+        "author": "Rani Anggraini",
+        "role": "Mahasiswi Komunikasi Unpad",
+        "rating": 4,
+        "date": "2026-08-31",
+        "comment": "Pas buat mahasiswa baru, harga terjangkau dan lingkungan banyak teman sekampus."
+      }
+    ],
+    "createdAt": "2026-10-30"
+  },
+  {
+    "id": "kos-17",
+    "slug": "buahbatu-telkom-putra-budget",
+    "title": "Kos Putra Sukabirus Buahbatu",
+    "category": "putra",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "buahbatu",
+    "areaName": "Buahbatu",
+    "address": "Jl. Sukabirus No. 45, Dayeuhkolot, Bandung",
+    "nearbyLandmarks": [
+      "350 m ke Gerbang Telkom University",
+      "200 m ke minimarket 24 jam",
+      "1.5 km ke Yogya Bojongsoang"
+    ],
+    "pricePerMonth": 650000,
+    "pricePerYear": 7200000,
+    "deposit": 150000,
+    "electricityIncluded": false,
+    "roomSize": "3 × 3 m",
+    "roomsAvailable": 5,
+    "rating": 4.3,
+    "reviewCount": 20,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": ["wifi", "kamar-mandi-dalam", "akses-24-jam"],
+    "images": ["/images/kos-putra-1.svg", "/images/eksterior-kos.svg"],
+    "description": "Kos putra paling hemat di dekat gerbang utama Telkom University. Tersedia kamar mandi dalam dengan ember dan kloset jongkok, parkir motor luas, dan warung makan murah di sepanjang jalan.",
+    "rules": [
+      "Khusus mahasiswa Telkom atau pekerja pria",
+      "Bayar sewa bulanan atau tahunan lebih hemat",
+      "Dilarang parkir di luar garis marka"
+    ],
+    "owner": {
+      "name": "H. Usep Hidayat",
+      "phone": "+62 813-2090-7817",
+      "whatsapp": "6281320907817",
+      "responseRate": "92% · < 30 mnt",
+      "joinedYear": 2019
+    },
+    "reviews": [
+      {
+        "id": "rev-17a",
+        "author": "Yoga Pratama",
+        "role": "Mahasiswa Telkom University",
+        "rating": 4,
+        "date": "2026-09-12",
+        "comment": "Harga paling masuk akal di Sukabirus dengan kamar mandi dalam dan WiFi lancar."
+      }
+    ],
+    "createdAt": "2026-10-28"
+  },
+  {
+    "id": "kos-18",
+    "slug": "skyline-studio-dago-apartemen",
+    "title": "Skyline Studio Dago Pakar",
+    "category": "apartemen",
+    "cityId": "bandung",
+    "cityName": "Bandung",
+    "areaId": "dago",
+    "areaName": "Dago",
+    "address": "Jl. Bukit Pakar Timur No. 12, Cimenyan, Bandung",
+    "nearbyLandmarks": [
+      "1.9 km ke Taman Hutan Raya Juanda",
+      "2.4 km ke ITB Dago",
+      "800 m ke kafe perbukitan Dago Pakar"
+    ],
+    "pricePerMonth": 4800000,
+    "pricePerYear": 52000000,
+    "deposit": 2000000,
+    "electricityIncluded": false,
+    "roomSize": "34 m²",
+    "roomsAvailable": 1,
+    "rating": 5.0,
+    "reviewCount": 11,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "isVerified": true,
+    "packageId": "gratis",
+    "facilities": [
+      "wifi",
+      "ac",
+      "kamar-mandi-dalam",
+      "parkir-mobil",
+      "dapur",
+      "laundry",
+      "akses-24-jam",
+      "water-heater"
+    ],
+    "images": [
+      "/images/apartemen-1.svg",
+      "/images/kos-eksklusif-2.svg",
+      "/images/fasilitas-komunal.svg"
+    ],
+    "description": "Studio premium dengan panorama lembah Bandung dari balkon pribadi. Dilengkapi smart lock, sofa bed, mesin kopi, serta meja kerja panjang untuk pengalaman tinggal setara hotel butik.",
+    "rules": [
+      "Dilarang merokok di dalam unit (tersedia balkon)",
+      "Check-in minimal sewa 1 bulan",
+      "Wajib mengikuti tata tertib gedung apartemen"
+    ],
+    "owner": {
+      "name": "Nataniel Gunawan",
+      "phone": "+62 811-2255-7818",
+      "whatsapp": "6281122557818",
+      "responseRate": "100% · < 10 mnt",
+      "joinedYear": 2022
+    },
+    "reviews": [
+      {
+        "id": "rev-18a",
+        "author": "Clarissa Wijaya",
+        "role": "Founder Studio Kreatif",
+        "rating": 5,
+        "date": "2026-11-11",
+        "comment": "Pemandangan sore luar biasa dan unit bersih sekali. Sangat tenang untuk fokus kerja."
+      }
+    ],
+    "createdAt": "2026-10-25"
+  }
+]

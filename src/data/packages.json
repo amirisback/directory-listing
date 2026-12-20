@@ -1,0 +1,55 @@
+[
+  {
+    "id": "gratis",
+    "name": "Listing Gratis",
+    "price": 0,
+    "durationLabel": "Aktif 60 hari",
+    "tagline": "Cocok untuk pemilik kos yang baru mencoba promosi online.",
+    "badgeLabel": null,
+    "highlighted": false,
+    "isFeatured": false,
+    "isBoostTop": false,
+    "features": [
+      "Tampil di direktori pencarian /listing",
+      "Halaman detail khusus & ramah SEO lokal",
+      "Tombol chat WhatsApp & telepon langsung",
+      "Hingga 2 slot foto kamar"
+    ]
+  },
+  {
+    "id": "featured-30",
+    "name": "Featured 30 Hari",
+    "price": 79000,
+    "durationLabel": "Per 30 hari",
+    "tagline": "Pilihan terbaik agar kamar kosong terisi lebih cepat.",
+    "badgeLabel": "Paling Diminati",
+    "highlighted": true,
+    "isFeatured": true,
+    "isBoostTop": false,
+    "features": [
+      "Semua fitur paket Listing Gratis",
+      "Tampil di section Listing Unggulan Beranda",
+      "Badge emas Featured / Sponsored yang menonjol",
+      "Prioritas urutan di atas listing reguler",
+      "Bingkai khusus agar lebih mudah dipindai pencari"
+    ]
+  },
+  {
+    "id": "boost-top",
+    "name": "Boost Top Area",
+    "price": 149000,
+    "durationLabel": "Per 30 hari",
+    "tagline": "Dominasi pencarian area kampus strategis dengan sorotan maksimal.",
+    "badgeLabel": "Top Area",
+    "highlighted": false,
+    "isFeatured": true,
+    "isBoostTop": true,
+    "features": [
+      "Semua fitur paket Featured 30 Hari",
+      "Posisi teratas khusus saat filter area dipilih",
+      "Badge ganda Top Area + Featured",
+      "Rekomendasi prioritas di halaman detail kos sekitar",
+      "Label prioritas verifikasi pemilik"
+    ]
+  }
+]

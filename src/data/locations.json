@@ -1,0 +1,100 @@
+{
+  "cities": [
+    {
+      "id": "yogyakarta",
+      "name": "Yogyakarta",
+      "province": "DI Yogyakarta",
+      "tagline": "Dekat UGM, UNY, UPN, dan pusat kreatif Sleman",
+      "highlights": ["Pogung", "Seturan", "Gejayan", "Kotabaru"]
+    },
+    {
+      "id": "bandung",
+      "name": "Bandung",
+      "province": "Jawa Barat",
+      "tagline": "Area sejuk sekitar ITB, Unpad, dan kawasan kerja Dago",
+      "highlights": ["Dago", "Dipatiukur", "Sukajadi", "Buahbatu"]
+    }
+  ],
+  "areas": [
+    {
+      "id": "pogung",
+      "cityId": "yogyakarta",
+      "name": "Pogung",
+      "district": "Mlati, Sleman",
+      "campusNear": "5 mnt ke UGM & RSUP Sardjito",
+      "description": "Kantong mahasiswa teknik dan kedokteran dengan akses kuliner 24 jam."
+    },
+    {
+      "id": "gejayan",
+      "cityId": "yogyakarta",
+      "name": "Gejayan",
+      "district": "Depok, Sleman",
+      "campusNear": "7 mnt ke UNY & Sanata Dharma",
+      "description": "Poros utama pendidikan, coworking space, dan transportasi Trans Jogja."
+    },
+    {
+      "id": "seturan",
+      "cityId": "yogyakarta",
+      "name": "Seturan",
+      "district": "Depok, Sleman",
+      "campusNear": "6 mnt ke UPN, YKPN & Atma Jaya",
+      "description": "Kawasan kos eksklusif modern dengan kafe dan pusat belanja lengkap."
+    },
+    {
+      "id": "babarsari",
+      "cityId": "yogyakarta",
+      "name": "Babarsari",
+      "district": "Depok, Sleman",
+      "campusNear": "4 mnt ke Atma Jaya & UPN",
+      "description": "Pilihan ekonomis hingga studio rapi dengan akses cepat ke Ringroad Utara."
+    },
+    {
+      "id": "kotabaru",
+      "cityId": "yogyakarta",
+      "name": "Kotabaru",
+      "district": "Gondokusuman, Kota Yogyakarta",
+      "campusNear": "8 mnt ke Stasiun Lempuyangan & Malioboro",
+      "description": "Lingkungan tenang dan rindang, favorit pekerja muda dan mahasiswa pascasarjana."
+    },
+    {
+      "id": "dago",
+      "cityId": "bandung",
+      "name": "Dago",
+      "district": "Coblong, Bandung",
+      "campusNear": "5 mnt ke ITB & Unpad Dipatiukur",
+      "description": "Udara sejuk perbukitan dengan banyak coliving modern dan kafe kerja."
+    },
+    {
+      "id": "dipatiukur",
+      "cityId": "bandung",
+      "name": "Dipatiukur",
+      "district": "Coblong, Bandung",
+      "campusNear": "3 mnt ke Unpad & Unikom",
+      "description": "Pusat kos mahasiswa dengan akses angkutan kota langsung ke pusat kota."
+    },
+    {
+      "id": "sukajadi",
+      "cityId": "bandung",
+      "name": "Sukajadi",
+      "district": "Sukajadi, Bandung",
+      "campusNear": "10 mnt ke Maranatha & PVJ",
+      "description": "Dekat mal, rumah sakit, dan koridor kantor kawasan Bandung Utara."
+    },
+    {
+      "id": "buahbatu",
+      "cityId": "bandung",
+      "name": "Buahbatu",
+      "district": "Buahbatu, Bandung",
+      "campusNear": "8 mnt ke Telkom University & ISBI",
+      "description": "Hunian strategis dengan harga terjangkau dan parkir mobil yang lega."
+    },
+    {
+      "id": "antapani",
+      "cityId": "bandung",
+      "name": "Antapani",
+      "district": "Antapani, Bandung",
+      "campusNear": "12 mnt ke Stasiun Kiaracondong",
+      "description": "Kawasan perumahan tertata dan tenang, ideal bagi pekerja maupun pasutri muda."
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { getCurrentLocale, getCurrentDictionary } from "@/lib/i18n-server";
+import { SiteFooter } from "@/app/_components/site-footer";
+import { SiteHeader } from "@/app/_components/site-header";
+import { getCurrentDictionary } from "@/lib/i18n-server";
 import { generatePageSeo, generateOrganizationJsonLd } from "@/lib/seo";
 import { ThemeProvider } from "./providers";
 import "./globals.css";
@@ -37,8 +39,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#09090b" },
+    { media: "(prefers-color-scheme: light)", color: "#f8fafc" },
+    { media: "(prefers-color-scheme: dark)", color: "#0a0f12" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -50,7 +52,7 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const locale = await getCurrentLocale();
+  const { locale, dict } = await getCurrentDictionary();
   const organizationJsonLd = generateOrganizationJsonLd();
 
   return (
@@ -60,7 +62,6 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-        {/* JSON-LD Structured Data — Organization */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -68,14 +69,39 @@ export default async function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col">
+      <body className="flex min-h-full flex-col bg-background text-foreground">
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <SiteHeader
+            labels={{
+              brand: dict.common.appName,
+              home: dict.nav.home,
+              listings: dict.nav.listings,
+              postListing: dict.nav.postListing,
+              saved: dict.nav.saved,
+              menu: dict.nav.menu,
+              close: dict.common.close,
+            }}
+          />
+          <main className="flex flex-1 flex-col">{children}</main>
+          <SiteFooter
+            labels={{
+              brand: dict.common.appName,
+              tagline: dict.footer.tagline,
+              colYogyakarta: dict.footer.colYogyakarta,
+              colBandung: dict.footer.colBandung,
+              colCategories: dict.footer.colCategories,
+              colPortal: dict.footer.colPortal,
+              listings: dict.nav.listings,
+              postListing: dict.nav.postListing,
+              saved: dict.nav.saved,
+              copyright: dict.footer.copyright,
+            }}
+          />
         </ThemeProvider>
       </body>
     </html>

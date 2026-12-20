@@ -1,0 +1,10 @@
+[
+  { "key": "wifi", "label": "WiFi Cepat" },
+  { "key": "ac", "label": "AC" },
+  { "key": "kamar-mandi-dalam", "label": "K. Mandi Dalam" },
+  { "key": "parkir-mobil", "label": "Parkir Mobil" },
+  { "key": "dapur", "label": "Dapur Bersama" },
+  { "key": "laundry", "label": "Laundry" },
+  { "key": "akses-24-jam", "label": "Akses 24 Jam" },
+  { "key": "water-heater", "label": "Water Heater" }
+]
