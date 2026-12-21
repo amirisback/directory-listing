@@ -37,9 +37,9 @@
       "water-heater"
     ],
     "images": [
-      "/images/kos-eksklusif-1.svg",
-      "/images/fasilitas-komunal.svg",
-      "/images/eksterior-kos.svg"
+      "/images/kos-eksklusif-1.webp",
+      "/images/fasilitas-komunal.webp",
+      "/images/eksterior-kos.webp"
     ],
     "description": "Hunian eksklusif baru di jantung Pogung dengan desain minimalis tropis, pencahayaan alami maksimal, serta meja kerja ergonomis. Cocok untuk mahasiswa kedokteran, teknik, atau pekerja remote yang mencari ketenangan dekat UGM.",
     "rules": [
@@ -112,9 +112,9 @@
       "water-heater"
     ],
     "images": [
-      "/images/kos-eksklusif-2.svg",
-      "/images/fasilitas-komunal.svg",
-      "/images/eksterior-kos.svg"
+      "/images/kos-eksklusif-2.webp",
+      "/images/fasilitas-komunal.webp",
+      "/images/eksterior-kos.webp"
     ],
     "description": "Coliving butik bernuansa kayu dan beton ekspos di udara sejuk Dago Atas. Tersedia lounge bersama untuk kerja kolaboratif, pantry lengkap dengan microwave, dan jendela besar menghadap pepohonan.",
     "rules": [
@@ -186,9 +186,9 @@
       "water-heater"
     ],
     "images": [
-      "/images/kos-putri-1.svg",
-      "/images/eksterior-kos.svg",
-      "/images/fasilitas-komunal.svg"
+      "/images/kos-putri-1.webp",
+      "/images/eksterior-kos.webp",
+      "/images/fasilitas-komunal.webp"
     ],
     "description": "Kos putri yang bersih, terang, dan terjaga keamanannya di tengah kawasan Seturan. Ibu kos tinggal di lokasi, tersedia ruang jemur beratap, serta dapur bersama dengan kompor induksi dan kulkas dua pintu.",
     "rules": [
@@ -253,9 +253,9 @@
       "water-heater"
     ],
     "images": [
-      "/images/apartemen-1.svg",
-      "/images/kos-eksklusif-2.svg",
-      "/images/fasilitas-komunal.svg"
+      "/images/apartemen-1.webp",
+      "/images/kos-eksklusif-2.webp",
+      "/images/fasilitas-komunal.webp"
     ],
     "description": "Unit apartemen studio full furnished dengan kitchen set pribadi, smart TV, balkon menghadap timur, serta akses kolam renang dan gym gedung. Ideal untuk pekerja profesional atau ekspatriat di Bandung Utara.",
     "rules": [
@@ -319,9 +319,9 @@
       "akses-24-jam"
     ],
     "images": [
-      "/images/kos-campur-1.svg",
-      "/images/fasilitas-komunal.svg",
-      "/images/eksterior-kos.svg"
+      "/images/kos-campur-1.webp",
+      "/images/fasilitas-komunal.webp",
+      "/images/eksterior-kos.webp"
     ],
     "description": "Coliving modern berkonsep komunitas kecil di gang tenang Gejayan. Lantai dipisah untuk penghuni pria dan wanita demi kenyamanan bersama, dilengkapi halaman hijau dan meja makan bersama.",
     "rules": [
@@ -383,7 +383,7 @@
       "akses-24-jam",
       "laundry"
     ],
-    "images": ["/images/kos-putra-1.svg", "/images/eksterior-kos.svg"],
+    "images": ["/images/kos-putra-1.webp", "/images/eksterior-kos.webp"],
     "description": "Kos putra rapi dan strategis tepat di koridor kampus Dipatiukur. Biaya sudah termasuk listrik standar, WiFi fiber 100 Mbps, dan air bersih. Cocok untuk mahasiswa yang ingin jalan kaki ke kampus.",
     "rules": [
       "Khusus mahasiswa dan pekerja pria",
@@ -438,7 +438,7 @@
     "isVerified": true,
     "packageId": "gratis",
     "facilities": ["wifi", "dapur", "akses-24-jam"],
-    "images": ["/images/kos-putra-1.svg", "/images/eksterior-kos.svg"],
+    "images": ["/images/kos-putra-1.webp", "/images/eksterior-kos.webp"],
     "description": "Pilihan ekonomis bagi mahasiswa UGM di area Pogung Baru. Tersedia kasur busa, lemari kayu, meja belajar, kamar mandi luar bersih yang rutin disikat tiga kali seminggu, dan parkiran motor beratap.",
     "rules": [
       "Khusus putra",
@@ -500,7 +500,7 @@
       "water-heater",
       "akses-24-jam"
     ],
-    "images": ["/images/kos-eksklusif-1.svg", "/images/fasilitas-komunal.svg"],
+    "images": ["/images/kos-eksklusif-1.webp", "/images/fasilitas-komunal.webp"],
     "description": "Bangunan tenang dengan sentuhan arsitektur klasik Kotabaru dan interior modern. Dikelilingi pohon rindang, cocok untuk pekerja kreatif, dokter residen, atau mahasiswa S2.",
     "rules": [
       "Dilarang merokok di dalam ruangan",
@@ -554,7 +554,7 @@
     "isVerified": false,
     "packageId": "gratis",
     "facilities": ["wifi", "kamar-mandi-dalam", "akses-24-jam", "laundry"],
-    "images": ["/images/kos-putra-1.svg", "/images/eksterior-kos.svg"],
+    "images": ["/images/kos-putra-1.webp", "/images/eksterior-kos.webp"],
     "description": "Kos praktis selangkah dari kampus Atma Jaya dan kawasan kuliner Babarsari. Setiap kamar dilengkapi jendela menghadap luar, lemari sliding, kasur springbed, dan kamar mandi dalam.",
     "rules": [
       "Khusus penghuni putra",
@@ -616,7 +616,7 @@
       "akses-24-jam",
       "water-heater"
     ],
-    "images": ["/images/apartemen-1.svg", "/images/kos-eksklusif-2.svg"],
+    "images": ["/images/apartemen-1.webp", "/images/kos-eksklusif-2.webp"],
     "description": "Studio loft modern di koridor Seturan-Babarsari dengan akses elevator, keamanan 24 jam, dan kitchen set pribadi. Sangat ideal untuk profesional yang sering berpindah kota atau pekerja remote.",
     "rules": [
       "Kapasitas maksimal 2 penghuni",
@@ -670,7 +670,7 @@
     "isVerified": true,
     "packageId": "gratis",
     "facilities": ["wifi", "kamar-mandi-dalam", "dapur", "laundry"],
-    "images": ["/images/kos-putri-1.svg", "/images/fasilitas-komunal.svg"],
+    "images": ["/images/kos-putri-1.webp", "/images/fasilitas-komunal.webp"],
     "description": "Kos putri hangat di kawasan Demangan Baru yang rindang dan mudah dijangkau dari UNY maupun UGM. Lingkungan bersih, banyak tempat makan sehat, dan ruang belajar bersama ber-AC.",
     "rules": [
       "Khusus putri",
@@ -724,7 +724,7 @@
     "isVerified": false,
     "packageId": "gratis",
     "facilities": ["wifi", "ac", "kamar-mandi-dalam", "akses-24-jam"],
-    "images": ["/images/kos-campur-1.svg", "/images/eksterior-kos.svg"],
+    "images": ["/images/kos-campur-1.webp", "/images/eksterior-kos.webp"],
     "description": "Hunian campur ekonomis dengan kamar ber-AC dan kamar mandi dalam di area Tambakbayan Babarsari. Tersedia akses 24 jam untuk pekerja shift atau mahasiswa tingkat akhir.",
     "rules": [
       "Wajib menjaga ketertiban dan norma setempat",
@@ -785,7 +785,7 @@
       "water-heater",
       "parkir-mobil"
     ],
-    "images": ["/images/kos-putri-1.svg", "/images/fasilitas-komunal.svg"],
+    "images": ["/images/kos-putri-1.webp", "/images/fasilitas-komunal.webp"],
     "description": "Kos putri sejuk di Tubagus Ismail dengan pemandangan pepohonan dan udara segar tanpa perlu AC sepanjang hari. Dilengkapi water heater pribadi, dapur bersama bersih, serta pengamanan CCTV 24 jam.",
     "rules": [
       "Khusus mahasiswi dan karyawati",
@@ -846,7 +846,7 @@
       "dapur",
       "akses-24-jam"
     ],
-    "images": ["/images/kos-campur-1.svg", "/images/eksterior-kos.svg"],
+    "images": ["/images/kos-campur-1.webp", "/images/eksterior-kos.webp"],
     "description": "Hunian modern dekat gerbang tol Buahbatu dan kampus Telkom University. Parkir mobil luas, akses kartu 24 jam, dan ruangan bersama dengan dispenser air minum gratis.",
     "rules": [
       "Wajib menunjukkan identitas resmi saat check-in",
@@ -906,7 +906,7 @@
       "dapur",
       "laundry"
     ],
-    "images": ["/images/eksterior-kos.svg", "/images/kos-campur-1.svg"],
+    "images": ["/images/eksterior-kos.webp", "/images/kos-campur-1.webp"],
     "description": "Hunian asri di tengah perumahan tertata Antapani Tengah. Lingkungan aman dan bebas banjir, cocok bagi pekerja kantoran atau pasangan muda yang mencari ketenangan dari pusat macet Bandung.",
     "rules": [
       "Tamu menginap maksimal 2 malam per minggu",
@@ -960,7 +960,7 @@
     "isVerified": false,
     "packageId": "gratis",
     "facilities": ["wifi", "dapur", "laundry", "akses-24-jam"],
-    "images": ["/images/kos-putri-1.svg", "/images/eksterior-kos.svg"],
+    "images": ["/images/kos-putri-1.webp", "/images/eksterior-kos.webp"],
     "description": "Kos putri ramah anggaran di Sekeloa dengan akses jalan kaki ke Unpad dan Unikom. Biaya sudah termasuk air bersih, listrik standar, dan WiFi bersama.",
     "rules": [
       "Khusus mahasiswi",
@@ -1014,7 +1014,7 @@
     "isVerified": true,
     "packageId": "gratis",
     "facilities": ["wifi", "kamar-mandi-dalam", "akses-24-jam"],
-    "images": ["/images/kos-putra-1.svg", "/images/eksterior-kos.svg"],
+    "images": ["/images/kos-putra-1.webp", "/images/eksterior-kos.webp"],
     "description": "Kos putra paling hemat di dekat gerbang utama Telkom University. Tersedia kamar mandi dalam dengan ember dan kloset jongkok, parkir motor luas, dan warung makan murah di sepanjang jalan.",
     "rules": [
       "Khusus mahasiswa Telkom atau pekerja pria",
@@ -1078,9 +1078,9 @@
       "water-heater"
     ],
     "images": [
-      "/images/apartemen-1.svg",
-      "/images/kos-eksklusif-2.svg",
-      "/images/fasilitas-komunal.svg"
+      "/images/apartemen-1.webp",
+      "/images/kos-eksklusif-2.webp",
+      "/images/fasilitas-komunal.webp"
     ],
     "description": "Studio premium dengan panorama lembah Bandung dari balkon pribadi. Dilengkapi smart lock, sofa bed, mesin kopi, serta meja kerja panjang untuk pengalaman tinggal setara hotel butik.",
     "rules": [

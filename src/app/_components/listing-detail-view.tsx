@@ -142,7 +142,7 @@ export function ListingDetailView({
   const images =
     listing.images.length > 0
       ? listing.images
-      : ["/images/kos-eksklusif-1.svg"];
+      : ["/images/kos-eksklusif-1.webp"];
   const selectedImage = images[activeImage] ?? images[0];
   const whatsappUrl = buildWhatsAppUrl(
     listing.owner.whatsapp,

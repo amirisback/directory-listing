@@ -63,7 +63,7 @@ export default async function ListingDetailPage({
         pricePerMonth: listing.pricePerMonth,
         rating: listing.rating,
         reviewCount: listing.reviewCount,
-        image: listing.images[0] ?? "/images/kos-eksklusif-1.svg",
+        image: listing.images[0] ?? "/images/kos-eksklusif-1.webp",
         telephone: listing.owner.phone,
       })
     : null;

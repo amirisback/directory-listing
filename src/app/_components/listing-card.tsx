@@ -33,7 +33,7 @@ export function ListingCard({
   perMonthLabel = "/bulan",
 }: ListingCardProps) {
   const category = getCategoryById(listing.category);
-  const coverImage = listing.images[0] ?? "/images/kos-eksklusif-1.svg";
+  const coverImage = listing.images[0] ?? "/images/kos-eksklusif-1.webp";
   const topFacilities = listing.facilities.slice(0, 4);
   const isPromoted = listing.isFeatured || listing.isBoostTop;
 

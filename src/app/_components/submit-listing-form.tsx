@@ -85,7 +85,7 @@ export function SubmitListingForm({ labels }: { labels: SubmitListingLabels }) {
     "kamar-mandi-dalam",
   ]);
   const [image, setImage] = useState(
-    LISTING_IMAGE_OPTIONS[0]?.value ?? "/images/kos-eksklusif-1.svg"
+    LISTING_IMAGE_OPTIONS[0]?.value ?? "/images/kos-eksklusif-1.webp"
   );
   const [description, setDescription] = useState("");
   const [rulesText, setRulesText] = useState(

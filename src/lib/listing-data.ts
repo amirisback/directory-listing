@@ -22,14 +22,14 @@ export const PACKAGES: PricingPackage[] = packagesJson as PricingPackage[];
 export const INITIAL_LISTINGS: ListingItem[] = listingsJson as ListingItem[];
 
 export const LISTING_IMAGE_OPTIONS: { value: string; label: string }[] = [
-  { value: "/images/kos-eksklusif-1.svg", label: "Kamar Eksklusif Kayu" },
-  { value: "/images/kos-eksklusif-2.svg", label: "Studio Loft Modern" },
-  { value: "/images/kos-putri-1.svg", label: "Kamar Putri Terang" },
-  { value: "/images/kos-putra-1.svg", label: "Kamar Putra Minimalis" },
-  { value: "/images/kos-campur-1.svg", label: "Coliving Tropis" },
-  { value: "/images/apartemen-1.svg", label: "Apartemen Studio" },
-  { value: "/images/fasilitas-komunal.svg", label: "Ruang Komunal" },
-  { value: "/images/eksterior-kos.svg", label: "Fasad Bangunan" },
+  { value: "/images/kos-eksklusif-1.webp", label: "Kamar Eksklusif Kayu" },
+  { value: "/images/kos-eksklusif-2.webp", label: "Studio Loft Modern" },
+  { value: "/images/kos-putri-1.webp", label: "Kamar Putri Terang" },
+  { value: "/images/kos-putra-1.webp", label: "Kamar Putra Minimalis" },
+  { value: "/images/kos-campur-1.webp", label: "Coliving Tropis" },
+  { value: "/images/apartemen-1.webp", label: "Apartemen Studio" },
+  { value: "/images/fasilitas-komunal.webp", label: "Ruang Komunal" },
+  { value: "/images/eksterior-kos.webp", label: "Fasad Bangunan" },
 ];
 
 export function getCityById(id: CityId | string): CityOption | undefined {
